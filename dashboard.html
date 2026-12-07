@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/dashboard.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="logo">Pulling <span>Blogs</span></a>
+        <nav class="site-nav" id="siteNav">
+          <ul>
+            <li><a href="#" id="theme-toggle">Dark mode</a></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li>
+              <a href="dashboard.html" class="show display active">Dashboard</a>
+            </li>
+            <li><a href="create-blog.html" class="nav-btn">Write</a></li>
+            <li>
+              <a href="index.html" class="nav-btn login">Login</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <div class="dashboard-layout" id="dashboardPage">
+      <aside class="dash-sidebar">
+        <div class="dash-logo">
+          <div class="dash-avatar">PB</div>
+          <div>
+            <div class="dash-name" id="welcomeName">Guest</div>
+            <div class="dash-role">Blog Author</div>
+          </div>
+        </div>
+
+        <nav class="dash-nav">
+          <a href="dashboard.html" class="dash-link active">Overview</a>
+          <a href="create-blog.html" class="dash-link">New Post</a>
+          <a href="#" class="dash-link">My Posts </a>
+          <a href="#" class="dash-link">Comments </a>
+          <a href="#" class="dash-link">Settings </a>
+        </nav>
+
+        <div class="dash-sidebar-footer">
+          <a href="index.html" class="dash-link" id="lB"> Logout </a>
+        </div>
+      </aside>
+
+      <main class="dash-main">
+        <div class="dash-topbar">
+          <div>
+            <h2>Dashboard Overview</h2>
+            <p class="dash-subtitle">
+              Manage your blog content and track your activity.
+            </p>
+          </div>
+          <a href="create-blog.html" class="btn btn-primary">+ New Post</a>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card card">
+            <div class="stat-info">
+              <div class="stat-num" id="totalBlogs">0</div>
+              <div class="stat-label">Total Posts</div>
+            </div>
+          </div>
+          <div class="stat-card card">
+            <div class="stat-info">
+              <div class="stat-num">1,240</div>
+              <div class="stat-label">Total Views</div>
+            </div>
+          </div>
+          <div class="stat-card card">
+            <div class="stat-info">
+              <div class="stat-num">48</div>
+              <div class="stat-label">Comments</div>
+            </div>
+          </div>
+          <div class="stat-card card">
+            <div class="stat-info">
+              <div class="stat-num">312</div>
+              <div class="stat-label">Likes</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="dash-section card">
+          <div class="dash-section-header">
+            <h3>Your Blog Posts</h3>
+            <a
+              href="create-blog.html"
+              class="btn btn-outline"
+              style="padding: 7px 16px; font-size: 0.82rem"
+              >+ Add New</a
+            >
+          </div>
+          <div class="table-wrap">
+            <table class="blog-table">
+              <thead>
+                <tr>
+                  <th>Title</th>
+                  <th>Category</th>
+                  <th>Date</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="blogTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">Pulling <span>Blogging</span></div>
+          <p>
+            A blog about design, technology, writing, and the things that make
+            life interesting.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="create-blog.html">Write</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Topics</h4>
+          <ul>
+            <li><a href="#">Design</a></li>
+            <li><a href="#">Technology</a></li>
+            <li><a href="#">Lifestyle</a></li>
+            <li><a href="#">Writing</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Pulling Blogging. Built with HTML &amp; CSS Grid.</p>
+      </div>
+    </footer>
+    <script src="JS/main.js"></script>
+    <script>
+      check();
+    </script>
+  </body>
+</html>

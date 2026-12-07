@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pulling Blogs</title>
+    <link rel="stylesheet" href="CSS/global.css" />
+    <link rel="stylesheet" href="CSS/home.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="logo">Pulling <span>Blogs</span></a>
+        <nav class="site-nav" id="siteNav">
+          <ul>
+            <li><a href="#" id="theme-toggle">Dark mode</a></li>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="dashboard.html" class="show display">Dashboard</a></li>
+            <li><a href="index.html" class="btn nav-logout display" id="lB">Logout</a></li>
+            <li><a href="#" class="nav-btn login" onclick="openLoginModal()">Login</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section class="title">
+      <div class="title-content">
+        <h1>Pulling Blogs</h1>
+        <p>
+          Discover insightful articles on design, technology, lifestyle, and
+          creativity. Written by thinkers, for curious minds.
+        </p>
+        <div class="title-actions">
+          <a href="#latest-posts" class="btn btn-primary">Explore Posts</a>
+          <a href="create-blog.html" class="btn btn-outline Sw display">Start Writing</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="search-bar-wrap">
+      <div class="search-bar">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="🔍   Search blog posts…"
+        />
+      </div>
+    </div>
+
+    <main class="main-layout" id="latest-posts">
+      <section class="content-area">
+        <div
+          class="section-header"
+          style="text-align: left; margin-bottom: 28px"
+        >
+          <h2>Latest Posts</h2>
+          <div class="underline" style="margin: 10px 0 0"></div>
+        </div>
+
+
+        <div class="blog-grid">
+          <article
+            class="blog-card card"
+            data-title="the art of minimalist writing">
+            <img src=Images/Writing.jpeg class="card-img">
+            <div class="card-body">
+              <div class="meta-row">
+                <span class="tag">Writing</span>
+                <span class="meta-date">Nov 25, 2026</span>
+              </div>
+              <h4>The Art of Minimalist Writing</h4>
+              <p>
+                Less is more. Discover how to strip your prose down to its most
+                powerful core.
+              </p>
+              <a href="#" class="read-more">Read more →</a>
+            </div>
+          </article>
+
+          <article
+            class="blog-card card"
+            data-title="building a morning routine that sticks">
+            <img src=Images/Morning.jpeg class="card-img"/>
+            <div class="card-body">
+              <div class="meta-row">
+                <span class="tag">Lifestyle</span>
+                <span class="meta-date">Nov 22, 2026</span>
+              </div>
+              <h4>Building a Morning Routine That Sticks</h4>
+              <p>
+                Science-backed habits to transform your mornings and boost daily
+                productivity.
+              </p>
+              <a href="#" class="read-more">Read more →</a>
+            </div>
+          </article>
+
+          <article
+            class="blog-card card"
+            data-title="git fundamentals every developer should know">
+            <img src=Images/Git.jpeg class="card-img"/>
+            <div class="card-body">
+              <div class="meta-row">
+                <span class="tag">Tech</span>
+                <span class="meta-date">Nov 19, 2026</span>
+              </div>
+              <h4>Git Fundamentals Every Developer Should Know</h4>
+              <p>
+                From init to push — a practical guide to version control that
+                every coder needs.
+              </p>
+              <a href="#" class="read-more">Read more →</a>
+            </div>
+          </article>
+
+          <article
+            class="blog-card card"
+            data-title="color theory for non-designers">
+            <img src=Images/Color-theory.jpeg class="card-img"/>
+            <div class="card-body">
+              <div class="meta-row">
+                <span class="tag">Design</span>
+                <span class="meta-date">Nov 15, 2026</span>
+              </div>
+              <h4>Color Theory for Non-Designers</h4>
+              <p>
+                Understand why some color combinations work beautifully while
+                others clash horribly.
+              </p>
+              <a href="#" class="read-more">Read more →</a>
+            </div>
+          </article>
+
+          <article
+            class="blog-card card"
+            data-title="the future of remote work">
+            <img src=Images/Future-of-Remote-Work.jpeg class="card-img"/>
+            <div class="card-body">
+              <div class="meta-row">
+                <span class="tag">Career</span>
+                <span class="meta-date">Nov 10, 2026</span>
+              </div>
+              <h4>The Future of Remote Work</h4>
+              <p>
+                How distributed teams are reshaping company cultures and office
+                architecture.
+              </p>
+              <a href="#" class="read-more">Read more →</a>
+            </div>
+          </article>
+
+          <article
+            class="blog-card card"
+            data-title="responsive design principles">
+            <img src=Images/Responsive.jpeg class="card-img"/>
+            <div class="card-body">
+              <div class="meta-row">
+                <span class="tag">Tech</span>
+                <span class="meta-date">Nov 5, 2026</span>
+              </div>
+              <h4>Responsive Design Principles</h4>
+              <p>
+                Build websites that look great on every screen, from watches to
+                widescreen monitors.
+              </p>
+              <a href="#" class="read-more">Read more →</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <aside class="sidebar">
+      <div class="widget card">
+        <h3>About This Blog</h3>
+        <p>Pulling Blogging is a space for curious minds — covering design, technology, creative writing, and everyday life.</p>
+        <a href="contact.html" class="btn btn-outline" style="margin-top:14px;width:100%;justify-content:center">Get in Touch</a>
+      </div>
+
+      <div class="widget card">
+        <h3>Categories</h3>
+        <ul class="category-list">
+          <li><a href="#">Design <span>12</span></a></li>
+          <li><a href="#">Technology <span>9</span></a></li>
+          <li><a href="#">Lifestyle <span>7</span></a></li>
+          <li><a href="#">Writing <span>5</span></a></li>
+          <li><a href="#">Career <span>4</span></a></li>
+        </ul>
+      </div>
+
+    </aside>
+    </main>
+
+    <div class="modal-overlay" id="modalOverlay" onclick="closeLoginModal()">
+    <div class="modal-box" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeLoginModal()">✕</button>
+      <div class="modal-logo">
+        <h2>Welcome</h2>
+        <p>Sign in to your Pulling Blogging account</p>
+      </div>
+
+      <div
+          id="loginError"
+          class="alert alert-error"
+          style="display: none"
+        ></div>
+
+      <form id="loginForm">
+        <div class="form-group">
+          <label for="username">Username</label>
+          <input type="text" id="username" placeholder="Enter username"
+          required />
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Enter password" required />
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;padding:13px;font-size:0.95rem">
+          Login →
+        </button>
+      </form>
+    </div>
+  </div>
+
+    <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">Pulling <span>Blogging</span></div>
+        <p>A blog about design, technology, writing, and the things that make life interesting.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="create-blog.html">Write</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Topics</h4>
+        <ul>
+          <li><a href="#">Design</a></li>
+          <li><a href="#">Technology</a></li>
+          <li><a href="#">Lifestyle</a></li>
+          <li><a href="#">Writing</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Pulling Blogging. Built with HTML &amp; CSS Grid.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    check();
+  </script>
+
+  </body>
+</html>
