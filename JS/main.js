@@ -98,7 +98,7 @@ function check() {
 function loginMode() {
   disp.classList.remove("display");
   disp2.classList.add("display");
-  disp3.classList.remove("display");
+  disp3?.classList.remove("display");
   logoutBtn.classList.remove("display");
 }
 
